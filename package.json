@@ -6,6 +6,6 @@
     "test": "node test.js"
   },
   "dependencies": {
-    "@rajshah4/demo-shared-lib": "1.0.0"
+    "@rajshah4/demo-shared-lib": "1.1.0"
   }
 }
