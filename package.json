@@ -1,0 +1,11 @@
+{
+  "name": "demo-service-b",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "@rajshah4/demo-shared-lib": "1.0.0"
+  }
+}
