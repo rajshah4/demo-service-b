@@ -1,6 +1,6 @@
-import { LegacyClient } from '@rajshah4/demo-shared-lib';
+import { ApiClient } from '@rajshah4/demo-shared-lib';
 
 export function buildGreeting(): string {
-  const client = new LegacyClient();
+  const client = new ApiClient();
   return `service-b: ${client.getMessage()}`;
 }
